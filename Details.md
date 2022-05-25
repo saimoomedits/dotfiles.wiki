@@ -2,7 +2,7 @@
 <img src="https://user-images.githubusercontent.com/72156551/170246700-043f5a70-e95b-40a8-8790-fd3dec05e278.png" width=220>
 </div>
 
-<h2 align=center><samp>Details</samp></h2>
+<h1 align=center><samp>Details</samp></h1>
 
 <p align=center>
 A bit more depth info about this setup.
