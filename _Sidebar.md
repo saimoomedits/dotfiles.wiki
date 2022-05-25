@@ -2,3 +2,4 @@
 
 - <b>[[Home]]</b>
 - <b>[[Keybinds]]</b>
+- <b>[[Details]]</b>
