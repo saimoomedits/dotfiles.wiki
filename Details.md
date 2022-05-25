@@ -10,7 +10,6 @@ A bit more depth info about this setup.
 
 <br>
 
----
 
 <br>
 
@@ -52,3 +51,107 @@ A bit more depth info about this setup.
 </td>
 </tr>
 </table>
+
+<br>
+<br>
+
+
+- <h3>Control center</h3>
+
+   A very useful control center widget with animations!<br>
+   Supports multi-monitors.
+
+<br>
+
+* The control Center has many features
+    * Profile
+    * Lock/Power button
+    * Brightness slider
+    * Volume slider
+    * Music widget with album art
+    * Dark mode button
+    * Wifi button
+    * Bluetooth button
+    * Bluelight button
+    * Dnd(`do not distrub`) button
+    * Microphone button
+    * Day, date month
+    * Expandable controls
+    * Battery status
+
+<br>
+
+* to expand/shrink extra controls
+    * Click on the little arrow at the bottom
+
+        <img src="https://user-images.githubusercontent.com/72156551/170327509-79c55bea-3377-4153-826c-e74427ea598b.png" width=300>
+
+<br>
+<br>
+
+
+- <h3>Dock</h3>
+
+     A tasklist dock module with pinned apps.<br>
+     This still needs a few more improvements to work on other setups.
+
+     <br>
+
+     * you can use this dock in your awesome config.
+     * but the only problem you (might) face is the pinned apps not showing proper icons.
+     * This is still being worked on, so please know what your doing before you use it.
+     * other than that, it should work perfectly.
+
+     <br>
+
+     * How to configure?
+         * You can customize the dock's colors, size, spacing, hide-timeout, etc in your theme file, `eg: theme.lua`
+         * example config:
+
+             <br>
+
+              ```lua
+              theme.awesome_dock_size = 80
+              theme.awesome_dock_pinned = {
+                  {"xterm", "terminal"},
+                  {"spotify", "spotify"},
+                  {"xterm"},
+                  {"thunar"}
+              }
+              theme.awesome_dock_color_active = theme.accent
+              theme.awesome_dock_color_inactive = theme.fg_color .. "66"
+              theme.awesome_dock_color_minimized = theme.accent .. "33"
+              theme.awesome_dock_color_hover = theme.fg_color .. "33"
+              theme.awesome_dock_color_bg = theme.bg_color
+              theme.awesome_dock_disabled = false
+              theme.awesome_dock_spacing = 10
+              theme.awesome_dock_timeout = 1.2
+              
+              ```
+
+              ```lua
+              --[[
+                 Pinned apps
+                 table example:
+                 { "app command", "app class"}
+
+                 * `app command` is well. the command that launches that app
+                 * `app class` is the class or name of the app for icons.
+             ]]
+             theme.awesome_dock_pinned = {
+                 {"spotify", "spotify"},
+                 {"xterm"},
+                 {"thunar"}
+             }
+              ```
+
+
+
+
+
+
+
+
+
+
+
